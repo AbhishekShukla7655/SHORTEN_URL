@@ -3,9 +3,6 @@
 A simple **URL Shortener web app** built using **Python & Streamlit**.  
 It converts long URLs into short links using the **TinyURL API**.
 
-## 🚀 Live Link
-👉 https://your-streamlit-app-link.streamlit.app
-
 ## 📸 Screenshot
 ![App Screenshot](SHORTEN.png)
 
@@ -31,3 +28,4 @@ python -m streamlit run app.py
 **Abhishek Shukla**  
 GitHub: https://github.com/AbhishekShukla7655  
 LinkedIn: https://www.linkedin.com/in/abhishek-shukla-in
+
